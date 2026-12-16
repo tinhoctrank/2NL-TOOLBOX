@@ -1,10 +1,10 @@
 {
   "feed_version": "1.0.0",
-  "updated_at": "2026-12-16T16:37:52.548Z",
+  "updated_at": "2026-12-16T17:25:08.609Z",
   "software_catalog_authoritative": true,
   "app_update": {
     "version": "2.0.0",
-    "download_url": "https://drive.google.com/file/d/1u4AS3fKU5uBabS9xhqJ3YMLhmvOZYscp/view?usp=drive_link",
+    "download_url": "https://drive.google.com/file/d/1DXVTsr2M-kKZlMZ17UIwv5DQfOZT-A5C/view?usp=drive_link",
     "sha256": "",
     "changelog": "",
     "mandatory": false
