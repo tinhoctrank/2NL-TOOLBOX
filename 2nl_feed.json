@@ -1,9 +1,9 @@
 {
   "feed_version": "1.0.0",
-  "updated_at": "2026-12-16T08:15:03.040Z",
+  "updated_at": "2026-12-16T16:23:45.719Z",
   "software_catalog_authoritative": true,
   "app_update": {
-    "version": "1.0.0",
+    "version": "2.0.0",
     "download_url": "",
     "sha256": "",
     "changelog": "",
@@ -50,7 +50,20 @@
   ],
   "hidden_category_ids": [],
   "hidden_software_ids": [
-    "winrar"
+    "winrar",
+    "wps",
+    "brave",
+    "bitwarden",
+    "nanazip",
+    "keepassxc",
+    "handbrake",
+    "qbittorrent",
+    "treesize",
+    "unigetui",
+    "wiztree",
+    "codeblocks",
+    "dbeaver",
+    "postman"
   ],
   "custom_software": [
     {
@@ -84,6 +97,36 @@
       "description": ""
     },
     {
+      "id": "wg-adobe-acrobat-reader-64-bit",
+      "name": "Adobe Acrobat Reader DC (64-bit)",
+      "category": "office",
+      "version": "23.001.20064",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://i.postimg.cc/wvbKJzmr/acrobat.png",
+      "download_url": "",
+      "winget_id": "Adobe.Acrobat.Reader.64-bit",
+      "install_type": "winget",
+      "silent_args": "",
+      "executable_hint": "",
+      "description": "Winget • Adobe"
+    },
+    {
+      "id": "wg-google-androidstudio",
+      "name": "Android Studio",
+      "category": "remote",
+      "version": "2022.1.1.19",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://i.imgur.com/FfKcF2R.png",
+      "download_url": "",
+      "winget_id": "Google.AndroidStudio",
+      "install_type": "winget",
+      "silent_args": "",
+      "executable_hint": "",
+      "description": "Winget • Google LLC"
+    },
+    {
       "id": "anydesk",
       "name": "AnyDesk",
       "category": "remote",
@@ -114,19 +157,19 @@
       "description": ""
     },
     {
-      "id": "bitwarden",
-      "name": "Bitwarden",
-      "category": "office",
-      "version": "1.0.0",
-      "tag": "Open Source",
-      "icon_type": "preset",
-      "icon_value": "bitwarden",
+      "id": "wg-google-backupandsync",
+      "name": "Backup and Sync from Google",
+      "category": "remote",
+      "version": "3.57.4043.4118",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://i.imgur.com/OAW2RMk.png",
       "download_url": "",
+      "winget_id": "Google.BackupAndSync",
       "install_type": "winget",
-      "winget_id": "Bitwarden.Bitwarden",
       "silent_args": "",
       "executable_hint": "",
-      "description": ""
+      "description": "Winget • Google, Inc."
     },
     {
       "id": "bleachbit",
@@ -144,6 +187,21 @@
       "description": ""
     },
     {
+      "id": "wg-blenderfoundation-blender",
+      "name": "Blender",
+      "category": "social",
+      "version": "3.4.1",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/blender.png",
+      "download_url": "",
+      "winget_id": "BlenderFoundation.Blender",
+      "install_type": "winget",
+      "silent_args": "",
+      "executable_hint": "",
+      "description": "Winget • Blender Foundation"
+    },
+    {
       "id": "bluestacks",
       "name": "BlueStacks 5",
       "category": "dev",
@@ -154,21 +212,6 @@
       "download_url": "",
       "install_type": "winget",
       "winget_id": "BlueStack.BlueStacks",
-      "silent_args": "",
-      "executable_hint": "",
-      "description": ""
-    },
-    {
-      "id": "brave",
-      "name": "Brave Browser",
-      "category": "browser",
-      "version": "1.0.0",
-      "tag": "Open Source",
-      "icon_type": "preset",
-      "icon_value": "brave",
-      "download_url": "",
-      "install_type": "winget",
-      "winget_id": "Brave.Brave",
       "silent_args": "",
       "executable_hint": "",
       "description": ""
@@ -204,19 +247,34 @@
       "description": ""
     },
     {
-      "id": "codeblocks",
-      "name": "Code::Blocks",
-      "category": "dev",
-      "version": "1.0.0",
-      "tag": "C/C++",
-      "icon_type": "preset",
-      "icon_value": "codeblocks",
+      "id": "wg-google-chromeremotedesktop",
+      "name": "Chrome Remote Desktop Host",
+      "category": "browser",
+      "version": "111.0.5563.12",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-chrome.png",
       "download_url": "",
+      "winget_id": "Google.ChromeRemoteDesktop",
       "install_type": "winget",
-      "winget_id": "CodeBlocks.CodeBlocks",
       "silent_args": "",
       "executable_hint": "",
-      "description": ""
+      "description": "Winget • Google LLC"
+    },
+    {
+      "id": "wg-cloudflare-warp",
+      "name": "Cloudflare WARP",
+      "category": "remote",
+      "version": "22.12.582.0",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cloudflare.png",
+      "download_url": "",
+      "winget_id": "Cloudflare.Warp",
+      "install_type": "winget",
+      "silent_args": "",
+      "executable_hint": "",
+      "description": "Winget • Cloudflare, Inc."
     },
     {
       "id": "coccoc",
@@ -259,21 +317,6 @@
       "download_url": "",
       "install_type": "winget",
       "winget_id": "CrystalDewWorld.CrystalDiskInfo",
-      "silent_args": "",
-      "executable_hint": "",
-      "description": ""
-    },
-    {
-      "id": "dbeaver",
-      "name": "DBeaver Community",
-      "category": "dev",
-      "version": "1.0.0",
-      "tag": "Open Source",
-      "icon_type": "preset",
-      "icon_value": "dbeaver",
-      "download_url": "",
-      "install_type": "winget",
-      "winget_id": "DBeaver.DBeaver.Community",
       "silent_args": "",
       "executable_hint": "",
       "description": ""
@@ -369,6 +412,21 @@
       "description": ""
     },
     {
+      "id": "wg-foxit-phantompdf",
+      "name": "Foxit PDF Phantom",
+      "category": "office",
+      "version": "12.1.0.15250",
+      "tag": "Winget",
+      "icon_type": "preset",
+      "icon_value": "foxit",
+      "download_url": "",
+      "winget_id": "Foxit.PhantomPDF",
+      "install_type": "winget",
+      "silent_args": "",
+      "executable_hint": "",
+      "description": "Winget • Foxit Software Inc."
+    },
+    {
       "id": "foxit",
       "name": "Foxit PDF Reader",
       "category": "office",
@@ -444,6 +502,21 @@
       "description": ""
     },
     {
+      "id": "wg-google-drive",
+      "name": "Google Drive",
+      "category": "remote",
+      "version": "71.0.3.0",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Google_Drive_icon_%282020%29.svg/1200px-Google_Drive_icon_%282020%29.svg.png",
+      "download_url": "",
+      "winget_id": "Google.Drive",
+      "install_type": "winget",
+      "silent_args": "",
+      "executable_hint": "",
+      "description": "Winget • Google LLC"
+    },
+    {
       "id": "gdrive",
       "name": "Google Drive",
       "category": "office",
@@ -457,6 +530,36 @@
       "silent_args": "",
       "executable_hint": "",
       "description": ""
+    },
+    {
+      "id": "wg-google-earthpro",
+      "name": "Google Earth Pro",
+      "category": "remote",
+      "version": "7.3.4.8642",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://images.icon-icons.com/188/PNG/256/Google_Earth_22883.png",
+      "download_url": "",
+      "winget_id": "Google.EarthPro",
+      "install_type": "winget",
+      "silent_args": "",
+      "executable_hint": "",
+      "description": "Winget • Google"
+    },
+    {
+      "id": "wg-arjun-g-google-meet-desktop",
+      "name": "Google Meet",
+      "category": "remote",
+      "version": "1.2.0",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Google_Meet_icon_%282020%29.svg/512px-Google_Meet_icon_%282020%29.svg.png",
+      "download_url": "",
+      "winget_id": "arjun-g.google-meet-desktop",
+      "install_type": "winget",
+      "silent_args": "",
+      "executable_hint": "",
+      "description": "Winget • Arjun Ganesan"
     },
     {
       "id": "gpuz",
@@ -484,21 +587,6 @@
       "download_url": "",
       "install_type": "winget",
       "winget_id": "Greenshot.Greenshot",
-      "silent_args": "",
-      "executable_hint": "",
-      "description": ""
-    },
-    {
-      "id": "handbrake",
-      "name": "HandBrake",
-      "category": "social",
-      "version": "1.0.0",
-      "tag": "Open Source",
-      "icon_type": "preset",
-      "icon_value": "handbrake",
-      "download_url": "",
-      "install_type": "winget",
-      "winget_id": "HandBrake.HandBrake",
       "silent_args": "",
       "executable_hint": "",
       "description": ""
@@ -532,6 +620,21 @@
       "silent_args": "",
       "executable_hint": "",
       "description": ""
+    },
+    {
+      "id": "wg-ilovepdf-ilovepdfdesktop",
+      "name": "iLovePDF",
+      "category": "office",
+      "version": "1.4.1.0",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://www.google.com/s2/favicons?domain=ilovepdf.com&sz=64",
+      "download_url": "",
+      "winget_id": "iLovePDF.iLovePDFDesktop",
+      "install_type": "winget",
+      "silent_args": "",
+      "executable_hint": "",
+      "description": "Winget • iLovePDF.S.L"
     },
     {
       "id": "inkscape",
@@ -574,21 +677,6 @@
       "download_url": "",
       "install_type": "winget",
       "winget_id": "CodecGuide.K-LiteCodecPack.Standard",
-      "silent_args": "",
-      "executable_hint": "",
-      "description": ""
-    },
-    {
-      "id": "keepassxc",
-      "name": "KeePassXC",
-      "category": "office",
-      "version": "1.0.0",
-      "tag": "Open Source",
-      "icon_type": "preset",
-      "icon_value": "keepassxc",
-      "download_url": "",
-      "install_type": "winget",
-      "winget_id": "KeePassXCTeam.KeePassXC",
       "silent_args": "",
       "executable_hint": "",
       "description": ""
@@ -684,21 +772,6 @@
       "description": ""
     },
     {
-      "id": "nanazip",
-      "name": "NanaZip",
-      "category": "office",
-      "version": "1.0.0",
-      "tag": "Open Source",
-      "icon_type": "preset",
-      "icon_value": "nanazip",
-      "download_url": "",
-      "install_type": "winget",
-      "winget_id": "M2Team.NanaZip",
-      "silent_args": "",
-      "executable_hint": "",
-      "description": ""
-    },
-    {
       "id": "nodejs",
       "name": "Node.js LTS",
       "category": "dev",
@@ -789,21 +862,6 @@
       "description": ""
     },
     {
-      "id": "postman",
-      "name": "Postman",
-      "category": "dev",
-      "version": "1.0.0",
-      "tag": "API",
-      "icon_type": "preset",
-      "icon_value": "postman",
-      "download_url": "",
-      "install_type": "winget",
-      "winget_id": "Postman.Postman",
-      "silent_args": "",
-      "executable_hint": "",
-      "description": ""
-    },
-    {
       "id": "potplayer",
       "name": "PotPlayer",
       "category": "social",
@@ -864,19 +922,19 @@
       "description": ""
     },
     {
-      "id": "qbittorrent",
-      "name": "qBittorrent",
-      "category": "social",
-      "version": "1.0.0",
-      "tag": "Open Source",
-      "icon_type": "preset",
-      "icon_value": "qbittorrent",
+      "id": "wg-radmin-vpn",
+      "name": "Radmin VPN",
+      "category": "remote",
+      "version": "1.2.4457",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://www.google.com/s2/favicons?domain=radmin-vpn.com&sz=64",
       "download_url": "",
+      "winget_id": "Radmin.VPN",
       "install_type": "winget",
-      "winget_id": "qBittorrent.qBittorrent",
       "silent_args": "",
       "executable_hint": "",
-      "description": ""
+      "description": "Winget • Famatech"
     },
     {
       "id": "revo",
@@ -954,6 +1012,21 @@
       "description": ""
     },
     {
+      "id": "wg-valve-steam",
+      "name": "Steam",
+      "category": "remote",
+      "version": "2.10.91.91",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/steam.png",
+      "download_url": "",
+      "winget_id": "Valve.Steam",
+      "install_type": "winget",
+      "silent_args": "",
+      "executable_hint": "",
+      "description": "Winget • Valve Corporation"
+    },
+    {
       "id": "sumatrapdf",
       "name": "SumatraPDF",
       "category": "office",
@@ -1014,21 +1087,6 @@
       "description": ""
     },
     {
-      "id": "treesize",
-      "name": "TreeSize Free",
-      "category": "remote",
-      "version": "1.0.0",
-      "tag": "Phân tích ổ",
-      "icon_type": "preset",
-      "icon_value": "treesize",
-      "download_url": "",
-      "install_type": "winget",
-      "winget_id": "JAMSoftware.TreeSize.Free",
-      "silent_args": "",
-      "executable_hint": "",
-      "description": ""
-    },
-    {
       "id": "ultraviewer",
       "name": "UltraViewer",
       "category": "remote",
@@ -1039,21 +1097,6 @@
       "download_url": "",
       "install_type": "winget",
       "winget_id": "DucFabulous.UltraViewer",
-      "silent_args": "",
-      "executable_hint": "",
-      "description": ""
-    },
-    {
-      "id": "unigetui",
-      "name": "UniGetUI",
-      "category": "remote",
-      "version": "1.0.0",
-      "tag": "Open Source",
-      "icon_type": "preset",
-      "icon_value": "unigetui",
-      "download_url": "",
-      "install_type": "winget",
-      "winget_id": "Devolutions.UniGetUI",
       "silent_args": "",
       "executable_hint": "",
       "description": ""
@@ -1209,6 +1252,21 @@
       "description": ""
     },
     {
+      "id": "wg-rarlab-winrar",
+      "name": "WinRAR",
+      "category": "office",
+      "version": "6.21.0",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://i.postimg.cc/mrqHDZxJ/winrar.png",
+      "download_url": "",
+      "winget_id": "RARLab.WinRAR",
+      "install_type": "winget",
+      "silent_args": "",
+      "executable_hint": "",
+      "description": "Winget • win.rar GmbH"
+    },
+    {
       "id": "winscp",
       "name": "WinSCP",
       "category": "dev",
@@ -1224,34 +1282,19 @@
       "description": ""
     },
     {
-      "id": "wiztree",
-      "name": "WizTree",
-      "category": "remote",
-      "version": "1.0.0",
-      "tag": "Phân tích ổ",
-      "icon_type": "preset",
-      "icon_value": "wiztree",
-      "download_url": "",
-      "install_type": "winget",
-      "winget_id": "AntibodySoftware.WizTree",
-      "silent_args": "",
-      "executable_hint": "",
-      "description": ""
-    },
-    {
-      "id": "wps",
-      "name": "WPS Office",
+      "id": "wg-corel-winzip",
+      "name": "WinZip",
       "category": "office",
-      "version": "1.0.0",
-      "tag": "Office",
-      "icon_type": "preset",
-      "icon_value": "wps",
+      "version": "27.0.15240",
+      "tag": "Winget",
+      "icon_type": "url",
+      "icon_value": "https://i.postimg.cc/hGB7GRhF/WinZip.png",
       "download_url": "",
+      "winget_id": "Corel.WinZip",
       "install_type": "winget",
-      "winget_id": "Kingsoft.WPSOffice",
       "silent_args": "",
       "executable_hint": "",
-      "description": ""
+      "description": "Winget • Corel Corporation"
     },
     {
       "id": "zalo",
