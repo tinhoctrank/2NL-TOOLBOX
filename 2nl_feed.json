@@ -1,0 +1,220 @@
+{
+  "feed_version": "1.0.0",
+  "updated_at": "2026-12-16T07:58:09.469Z",
+  "app_update": {
+    "version": "1.0.0",
+    "download_url": "",
+    "sha256": "",
+    "changelog": "",
+    "mandatory": false
+  },
+  "custom_categories": [],
+  "category_order": [],
+  "hidden_category_ids": [],
+  "hidden_software_ids": [],
+  "custom_software": [],
+  "custom_printers": [
+    {
+      "id": "drv-canon-canon-2900",
+      "brand": "Canon",
+      "model": "Canon 2900",
+      "driver_name": "Canon 2900",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/19h3rtTWPgzqJjEwBLu6eD33ptVQvzFlT/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": [
+        "2900"
+      ]
+    },
+    {
+      "id": "drv-canon-canon-6030",
+      "brand": "Canon",
+      "model": "Canon 6030",
+      "driver_name": "Canon 6030/6030B/6030W",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/1VywZgcs1jiNvPFOmLTx_Yer2NmFmnyGF/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": [
+        "6030",
+        "6030B",
+        "6030w"
+      ]
+    },
+    {
+      "id": "drv-hp-hp-1020",
+      "brand": "HP",
+      "model": "HP 1020",
+      "driver_name": "HP 1020",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/18hh-NmWIB9HNOKAzLmvyLIRAy5HpN19U/view?usp=drive_link",
+      "install_type": "inf_zip",
+      "silent_args": "",
+      "match_keywords": [
+        "1020"
+      ]
+    },
+    {
+      "id": "drv-hp-hp-p1000-p1600",
+      "brand": "HP",
+      "model": "HP P1000-P1600",
+      "driver_name": "HP P1000-P1600",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/1Wq7QX4Hagm9m-s609X4LXGM34aE0cAFU/view?usp=drive_link",
+      "install_type": "inf_zip",
+      "silent_args": "",
+      "match_keywords": [
+        "1000",
+        "1020",
+        "1005",
+        "1100",
+        "1106",
+        "1560",
+        "1600",
+        "1108"
+      ]
+    },
+    {
+      "id": "drv-hp-hp-scanjet-pro-n4000",
+      "brand": "HP",
+      "model": "HP ScanJet Pro N4000",
+      "driver_name": "HP ScanJet Pro N4000",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/1gwFLBqJeRer7rkbqHaoOKQt4s5ANCHEb/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": [
+        "N4000"
+      ]
+    },
+    {
+      "id": "drv-hp-hp-scanjet-pro-2000-s2",
+      "brand": "HP",
+      "model": "HP ScanJet Pro 2000 s2",
+      "driver_name": "HP ScanJet Pro 2000 s2",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/1x3S44NhnQecx87bUvjEAl33pSjVelEws/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": [
+        "2000 s2"
+      ]
+    },
+    {
+      "id": "drv-brother-brother-hl2321d-win10",
+      "brand": "Brother",
+      "model": "Brother HL2321D-Win10",
+      "driver_name": "Brother HL2321D-Win10",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/18R2MIMyPkpcddObz2ztp0JsACBe2VsZP/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": [
+        "2321D"
+      ]
+    },
+    {
+      "id": "drv-brother-brother-hl2321d-win-11",
+      "brand": "Brother",
+      "model": "Brother HL2321D-Win 11",
+      "driver_name": "Brother HL2321D-Win 11",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/1RmHZyL9z_5dra0XTgnVnkAgpFPNn-n_6/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": [
+        "2321D"
+      ]
+    },
+    {
+      "id": "drv-brother-brother-hl2366dw-win-10",
+      "brand": "Brother",
+      "model": "Brother HL2366DW-Win 10",
+      "driver_name": "Brother HL2366DW-Win 10",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/13wTCImx8V5YfrC0iyWX94Ix9itwKQ3VZ/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": [
+        "2366DW"
+      ]
+    },
+    {
+      "id": "drv-brother-brother-hl2366dw-win-11",
+      "brand": "Brother",
+      "model": "Brother HL2366DW-Win 11",
+      "driver_name": "Brother HL2366DW-Win 11",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/1S-57dTZD9pIsuDBYZHOa1E1YeJ0kLFj-/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": [
+        "2366DW"
+      ]
+    },
+    {
+      "id": "drv-epson-epson-l805-web",
+      "brand": "Epson",
+      "model": "Epson L805 Web",
+      "driver_name": "Epson L805 Web",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/1cpZfPUi_R0lEbw67cXcmeLS8ftldh3kn/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": [
+        "L805"
+      ]
+    },
+    {
+      "id": "drv-epson-epson-l8050-web",
+      "brand": "Epson",
+      "model": "Epson L8050 Web",
+      "driver_name": "Epson L8050 Web",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/1M1pIfEJuYebCfySi9diq1oJl8cVCJXq8/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": [
+        "L8050"
+      ]
+    },
+    {
+      "id": "drv-epson-epson-l310",
+      "brand": "Epson",
+      "model": "Epson L310",
+      "driver_name": "Epson L310",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/1mu5_7_5bITa7tOUV0iLyrJnHkRTxkvKJ/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": [
+        "L310"
+      ]
+    },
+    {
+      "id": "drv-epson-epson-l3210",
+      "brand": "Epson",
+      "model": "Epson L3210",
+      "driver_name": "Epson L3210",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/1N8AJiEO_fIgTirc2OZYov9HAwlLOHjkJ/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": [
+        "L3210"
+      ]
+    },
+    {
+      "id": "drv-epson-epson-easy-photo",
+      "brand": "Epson",
+      "model": "Epson Easy Photo",
+      "driver_name": "Epson Easy Photo",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/1JIOoD44_8mrNQ_0iHKhVpS6xwf03m_kd/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": []
+    }
+  ]
+}
