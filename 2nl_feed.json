@@ -1,10 +1,10 @@
 {
   "feed_version": "1.0.0",
-  "updated_at": "2026-12-16T16:23:45.719Z",
+  "updated_at": "2026-12-16T16:37:52.548Z",
   "software_catalog_authoritative": true,
   "app_update": {
     "version": "2.0.0",
-    "download_url": "",
+    "download_url": "https://drive.google.com/file/d/1u4AS3fKU5uBabS9xhqJ3YMLhmvOZYscp/view?usp=drive_link",
     "sha256": "",
     "changelog": "",
     "mandatory": false
@@ -105,8 +105,8 @@
       "icon_type": "url",
       "icon_value": "https://i.postimg.cc/wvbKJzmr/acrobat.png",
       "download_url": "",
-      "winget_id": "Adobe.Acrobat.Reader.64-bit",
       "install_type": "winget",
+      "winget_id": "Adobe.Acrobat.Reader.64-bit",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Adobe"
@@ -120,8 +120,8 @@
       "icon_type": "url",
       "icon_value": "https://i.imgur.com/FfKcF2R.png",
       "download_url": "",
-      "winget_id": "Google.AndroidStudio",
       "install_type": "winget",
+      "winget_id": "Google.AndroidStudio",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Google LLC"
@@ -165,8 +165,8 @@
       "icon_type": "url",
       "icon_value": "https://i.imgur.com/OAW2RMk.png",
       "download_url": "",
-      "winget_id": "Google.BackupAndSync",
       "install_type": "winget",
+      "winget_id": "Google.BackupAndSync",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Google, Inc."
@@ -195,8 +195,8 @@
       "icon_type": "url",
       "icon_value": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/blender.png",
       "download_url": "",
-      "winget_id": "BlenderFoundation.Blender",
       "install_type": "winget",
+      "winget_id": "BlenderFoundation.Blender",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Blender Foundation"
@@ -255,8 +255,8 @@
       "icon_type": "url",
       "icon_value": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-chrome.png",
       "download_url": "",
-      "winget_id": "Google.ChromeRemoteDesktop",
       "install_type": "winget",
+      "winget_id": "Google.ChromeRemoteDesktop",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Google LLC"
@@ -270,8 +270,8 @@
       "icon_type": "url",
       "icon_value": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cloudflare.png",
       "download_url": "",
-      "winget_id": "Cloudflare.Warp",
       "install_type": "winget",
+      "winget_id": "Cloudflare.Warp",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Cloudflare, Inc."
@@ -420,8 +420,8 @@
       "icon_type": "preset",
       "icon_value": "foxit",
       "download_url": "",
-      "winget_id": "Foxit.PhantomPDF",
       "install_type": "winget",
+      "winget_id": "Foxit.PhantomPDF",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Foxit Software Inc."
@@ -510,8 +510,8 @@
       "icon_type": "url",
       "icon_value": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Google_Drive_icon_%282020%29.svg/1200px-Google_Drive_icon_%282020%29.svg.png",
       "download_url": "",
-      "winget_id": "Google.Drive",
       "install_type": "winget",
+      "winget_id": "Google.Drive",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Google LLC"
@@ -540,8 +540,8 @@
       "icon_type": "url",
       "icon_value": "https://images.icon-icons.com/188/PNG/256/Google_Earth_22883.png",
       "download_url": "",
-      "winget_id": "Google.EarthPro",
       "install_type": "winget",
+      "winget_id": "Google.EarthPro",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Google"
@@ -555,8 +555,8 @@
       "icon_type": "url",
       "icon_value": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Google_Meet_icon_%282020%29.svg/512px-Google_Meet_icon_%282020%29.svg.png",
       "download_url": "",
-      "winget_id": "arjun-g.google-meet-desktop",
       "install_type": "winget",
+      "winget_id": "arjun-g.google-meet-desktop",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Arjun Ganesan"
@@ -630,8 +630,8 @@
       "icon_type": "url",
       "icon_value": "https://www.google.com/s2/favicons?domain=ilovepdf.com&sz=64",
       "download_url": "",
-      "winget_id": "iLovePDF.iLovePDFDesktop",
       "install_type": "winget",
+      "winget_id": "iLovePDF.iLovePDFDesktop",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • iLovePDF.S.L"
@@ -930,8 +930,8 @@
       "icon_type": "url",
       "icon_value": "https://www.google.com/s2/favicons?domain=radmin-vpn.com&sz=64",
       "download_url": "",
-      "winget_id": "Radmin.VPN",
       "install_type": "winget",
+      "winget_id": "Radmin.VPN",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Famatech"
@@ -1020,8 +1020,8 @@
       "icon_type": "url",
       "icon_value": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/steam.png",
       "download_url": "",
-      "winget_id": "Valve.Steam",
       "install_type": "winget",
+      "winget_id": "Valve.Steam",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Valve Corporation"
@@ -1260,8 +1260,8 @@
       "icon_type": "url",
       "icon_value": "https://i.postimg.cc/mrqHDZxJ/winrar.png",
       "download_url": "",
-      "winget_id": "RARLab.WinRAR",
       "install_type": "winget",
+      "winget_id": "RARLab.WinRAR",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • win.rar GmbH"
@@ -1290,8 +1290,8 @@
       "icon_type": "url",
       "icon_value": "https://i.postimg.cc/hGB7GRhF/WinZip.png",
       "download_url": "",
-      "winget_id": "Corel.WinZip",
       "install_type": "winget",
+      "winget_id": "Corel.WinZip",
       "silent_args": "",
       "executable_hint": "",
       "description": "Winget • Corel Corporation"
@@ -1345,15 +1345,13 @@
       "id": "drv-canon-canon-6030",
       "brand": "Canon",
       "model": "Canon 6030",
-      "driver_name": "Canon 6030/6030B/6030W",
+      "driver_name": "Canon 6030",
       "version": "1.0.0",
-      "download_url": "https://drive.google.com/file/d/1VywZgcs1jiNvPFOmLTx_Yer2NmFmnyGF/view?usp=drive_link",
-      "install_type": "exe_extract_inf",
+      "download_url": "https://drive.google.com/file/d/1zeNqDY_7QFdMIic9igKC01mTXvgflXmf/view?usp=drive_link",
+      "install_type": "inf_zip",
       "silent_args": "",
       "match_keywords": [
-        "6030",
-        "6030B",
-        "6030w"
+        "6030"
       ]
     },
     {
@@ -1363,7 +1361,7 @@
       "driver_name": "HP 1020",
       "version": "1.0.0",
       "download_url": "https://drive.google.com/file/d/18hh-NmWIB9HNOKAzLmvyLIRAy5HpN19U/view?usp=drive_link",
-      "install_type": "inf_zip",
+      "install_type": "exe_extract_inf",
       "silent_args": "",
       "match_keywords": [
         "1020"
@@ -1526,6 +1524,17 @@
       "driver_name": "Epson Easy Photo",
       "version": "1.0.0",
       "download_url": "https://drive.google.com/file/d/1JIOoD44_8mrNQ_0iHKhVpS6xwf03m_kd/view?usp=drive_link",
+      "install_type": "exe_extract_inf",
+      "silent_args": "",
+      "match_keywords": []
+    },
+    {
+      "id": "drv-hp-hp-p1000-p1500",
+      "brand": "HP",
+      "model": "HP P1000-P1500",
+      "driver_name": "HP P1000-P1500",
+      "version": "1.0.0",
+      "download_url": "https://drive.google.com/file/d/1u8v0kXqQhVyLSgb8t_MmbebBDxNC2oSQ/view?usp=drive_link",
       "install_type": "exe_extract_inf",
       "silent_args": "",
       "match_keywords": []
