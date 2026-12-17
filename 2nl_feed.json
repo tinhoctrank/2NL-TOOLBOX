@@ -1,9 +1,9 @@
 {
   "feed_version": "1.0.0",
-  "updated_at": "2026-12-16T17:25:08.609Z",
+  "updated_at": "2026-12-17T07:50:14.444Z",
   "software_catalog_authoritative": true,
   "app_update": {
-    "version": "2.0.0",
+    "version": "2.2.0",
     "download_url": "https://drive.google.com/file/d/1DXVTsr2M-kKZlMZ17UIwv5DQfOZT-A5C/view?usp=drive_link",
     "sha256": "",
     "changelog": "",
