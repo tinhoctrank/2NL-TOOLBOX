@@ -1,12 +1,12 @@
 {
   "feed_version": "1.0.0",
-  "updated_at": "2026-12-20T02:28:12.919Z",
+  "updated_at": "2026-12-22T15:36:08.418Z",
   "software_catalog_authoritative": true,
   "app_update": {
-    "version": "2.3.0",
+    "version": "3.0.0",
     "download_url": "https://drive.google.com/file/d/14a3RdwSbxbVCGqxbVdSyuBO72nBKlQ7R/view?usp=drive_link",
     "sha256": "",
-    "changelog": "",
+    "changelog": "Fix lỗi giao diện và cải tiến tính năng. Bổ sung công cụ Chuẩn đoán phần cứng.  Ngôn ngữ và Bàn phím hệ thống. Trợ lý ảo Noli AI",
     "mandatory": false
   },
   "custom_categories": [
@@ -1539,5 +1539,6 @@
       "silent_args": "",
       "match_keywords": []
     }
-  ]
+  ],
+  "noli_sync_token": "NOLI2E:ga23JRTtflHyoTStyFIR98rL_iRC0LzrZ1RYITbUQ4IbqHqtsnJw8ppDSdbbcMpcw4fnw4hnugpfXi4BJWDpCV8i7NQQ0EoL4lhXdIoYYR3lno8BXwtJkvuGqLTx9svtgtcQ5sa9JaQMQtxQdWBu644u0028spTQAn2Hy10fgoDig6WJwXaHUL6R-OAGQTjV_-5N-YFkECVP6bBDknh93_AvDSdP"
 }
