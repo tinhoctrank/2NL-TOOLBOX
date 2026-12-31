@@ -1,9 +1,9 @@
 {
   "feed_version": "1.0.0",
-  "updated_at": "2026-12-31T16:12:51.527Z",
+  "updated_at": "2026-12-31T17:09:48.810Z",
   "software_catalog_authoritative": true,
   "app_update": {
-    "version": "3.2.0",
+    "version": "3.3.0",
     "download_url": "https://drive.google.com/file/d/14a3RdwSbxbVCGqxbVdSyuBO72nBKlQ7R/view?usp=drive_link",
     "sha256": "",
     "changelog": "",
@@ -1978,5 +1978,5 @@
       "match_keywords": []
     }
   ],
-  "noli_sync_token": "NOLI2E:A256KPXge5dXVUjKzLILHKYvHD7nlk47eKHCiegK1xOTrancMpLi_l5DrcLWqqAFu7i1go43EivHyY_QuLNFhLZhYRs2toz_c6dfc26Bt21DcdyA0dzKUkvIaisZe7bSvHh6SxMbyJXNivEE928GU6fpIMY3H7PPOGwP2j-tD2mFytfaJlAoOjdxk8ek7-6oyy4n-B8OpVx46Uw5gAdDu6B78uHJ"
+  "noli_sync_token": "NOLI2E:2GUDHy4dCUSdObeHf9mBW7dwT5w5afrH1tmYzplDCS9XNX0rrOkJKJF_CmLix-sw3qQRjde5sb1gPANC7eF9EPpi3xH7wFst0ASNAptcd5a0E1nSvOw1DE4PsXvcVCo_ShToZGK7wQi0bh6QdJuGxDrkquxfvBVaIA09ILaENoF9T4AZ6ukN8cInXFRUBbmX1_h2Ut5rKP3QDNbghgIhcuCkdiXq"
 }
